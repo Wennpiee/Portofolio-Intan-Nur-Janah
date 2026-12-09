@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF9ED">
+  <title>Intan Nur Janah — Portofolio Pribadi Kreatif</title>
+  <meta name="description" content="Portofolio pribadi Intan Nur Janah, mahasiswi Informatika yang antusias pada web development, desain UI/UX, dan desain kreatif.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= NAVIGATION BAR ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo" aria-label="Beranda Intan Nur Janah">
+        <span class="brand-leaf" aria-hidden="true"></span>
+        <span class="brand-text">intan<span class="brand-dot">.</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#about" class="nav-link">Tentang Saya</a>
+        <a href="#education" class="nav-link">Pendidikan</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#skills" class="nav-link">Keahlian</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#uiux" class="nav-link">UI/UX</a>
+        <a href="#certificates" class="nav-link">Sertifikat</a>
+        <a href="#contact" class="nav-link nav-link-cta">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section" id="home">
+      <!-- Dekorasi ceria yang aman di sudut (tidak menutupi teks) -->
+      <svg class="deco deco-sparkle-1 anim-twinkle" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 4 L37 25 L58 30 L37 35 L32 56 L27 35 L6 30 L27 25 Z" fill="#F7D96B" stroke="#344B3B" stroke-width="2.2" stroke-linejoin="round"/>
+      </svg>
+
+      <svg class="deco deco-daisy-1 anim-spin-slow" viewBox="0 0 80 80" aria-hidden="true">
+        <g fill="#FF9FB2" stroke="#344B3B" stroke-width="2.2">
+          <circle cx="40" cy="18" r="11"/>
+          <circle cx="62" cy="40" r="11"/>
+          <circle cx="40" cy="62" r="11"/>
+          <circle cx="18" cy="40" r="11"/>
+        </g>
+        <circle cx="40" cy="40" r="10" fill="#F7D96B" stroke="#344B3B" stroke-width="2.2"/>
+      </svg>
+
+      <svg class="deco deco-palette anim-float-c" viewBox="0 0 130 105" aria-hidden="true">
+        <path d="M66 14 C98 14, 118 32, 118 54 C118 69, 107 78, 94 78 C85 78, 82 82, 82 88 C82 95, 76 100, 65 100 C33 100, 10 80, 10 55 C10 31, 35 14, 66 14 Z" fill="#FFFDF7" stroke="#344B3B" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="94" cy="58" r="7.5" fill="#FFF9ED" stroke="#344B3B" stroke-width="2"/>
+        <circle cx="34" cy="48" r="8" fill="#FF9FB2" stroke="#344B3B" stroke-width="1.8"/>
+        <circle cx="52" cy="32" r="7.5" fill="#F7D96B" stroke="#344B3B" stroke-width="1.8"/>
+        <circle cx="77" cy="29" r="7.5" fill="#B9DDB8" stroke="#344B3B" stroke-width="1.8"/>
+        <circle cx="98" cy="39" r="7" fill="#A8DCF7" stroke="#344B3B" stroke-width="1.8"/>
+        <circle cx="42" cy="72" r="7.5" fill="#C9B8F0" stroke="#344B3B" stroke-width="1.8"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-greeting-pill">
+            <span class="greeting-sparkle" aria-hidden="true">✦</span>
+            <span>HI, NICE TO MEET YOU!</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hai, Saya <span class="name-highlight">Intan Nur Janah</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Mahasiswi Informatika yang bersemangat menciptakan pengalaman digital yang estetik, segar, dan nyaman digunakan melalui pengembangan web, desain UI/UX, serta desain kreatif.
+          </p>
+
+          <p class="hero-intro">
+            Terus bereksperimen di persimpangan teknologi dan kreativitas, satu karya seru di setiap langkahnya.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Lihat Karya Saya</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#about" class="btn btn-secondary">
+              <span>Kenali Saya</span>
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span class="handwritten-note">Informatika · Semester 5 · UIN SMHB</span>
+            <svg class="hero-inline-squiggle anim-wiggle" viewBox="0 0 90 24" aria-hidden="true">
+              <path d="M4 14 C 16 4, 28 22, 42 12 C 56 2, 68 20, 86 10" fill="none" stroke="#FF9FB2" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-backdrop" aria-hidden="true"></div>
+          <div class="portrait-blob-accent" aria-hidden="true"></div>
+
+          <figure class="portrait-frame">
+            <img
+              src="assets/images/intan-profile.jpg"
+              alt="Intan Nur Janah — Mahasiswi Informatika"
+              class="portrait-img"
+            >
+          </figure>
+
+          <!-- Stiker dekoratif kecil di sekitar foto -->
+          <div class="hero-sticker sticker-top-left" aria-hidden="true">
+            <span class="sticker-emoji">🧠</span>
+            <span>Visual Thinker</span>
+          </div>
+
+          <div class="hero-sticker sticker-bottom-right" aria-hidden="true">
+            <span class="sticker-emoji">✨</span>
+            <span>UI/UX &amp; Web</span>
+          </div>
+
+          <svg class="hero-doodle-leaf" viewBox="0 0 70 70" aria-hidden="true">
+            <path d="M14 56 C14 26, 36 12, 58 14 C56 38, 42 56, 14 56 Z" fill="#B9DDB8" stroke="#344B3B" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M14 56 C28 42, 40 30, 54 16" fill="none" stroke="#344B3B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Transisi gelombang organik & ornamen animasi unik (pengganti marquee pasaran) -->
+      <div class="hero-wave-stage" aria-hidden="true">
+        <div class="hero-orbit-pills">
+          <span class="orbit-pill orbit-a">✦ Kreatif</span>
+          <span class="orbit-pill orbit-b">&lt;/&gt; Logika</span>
+          <span class="orbit-pill orbit-c">✿ UI/UX</span>
+          <span class="orbit-pill orbit-d">🌱 INTP</span>
+        </div>
+        <svg class="hero-wave-svg" viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path class="wave-back" d="M0,48 C220,96 420,6 720,48 C1020,90 1240,12 1440,50 L1440,110 L0,110 Z" fill="#DCEFD9"/>
+          <path class="wave-mid" d="M0,64 C280,18 520,98 840,56 C1120,18 1280,84 1440,62 L1440,110 L0,110 Z" fill="#B9DDB8" opacity="0.55"/>
+          <path class="wave-front" d="M0,78 C320,42 620,104 960,68 C1200,42 1340,86 1440,74 L1440,110 L0,110 Z" fill="#FFF9ED"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="about-wrapper">
+          <div class="about-visual reveal">
+            <!-- Elemen coding & desain interaktif bergerak -->
+            <button type="button" class="about-float-chip chip-code" id="intpCodeChip" title="Klik untuk mengganti mode pikir INTP">
+              <span class="chip-mono">&lt;/&gt;</span>
+              <span class="chip-label">if (penasaran) bikin();</span>
+            </button>
+
+            <div class="about-float-chip chip-design" aria-hidden="true">
+              <span class="chip-swatch-row">
+                <i style="background:#B9DDB8"></i>
+                <i style="background:#F6E7A6"></i>
+                <i style="background:#FF9FB2"></i>
+                <i style="background:#A8DCF7"></i>
+              </span>
+              <span>UI/UX &amp; Visual</span>
+            </div>
+
+            <div class="about-scrapbook-card">
+              <div class="washi-tape tape-peach" aria-hidden="true"></div>
+              <figure class="about-mini-photo about-portrait-card">
+                <img
+                  src="assets/images/intan-about.jpg"
+                  alt="Intan Nur Janah — INTP Visual Thinker"
+                  loading="lazy"
+                >
+                <figcaption class="polaroid-caption">INTP · Visual Thinker ✦</figcaption>
+              </figure>
+              <div class="about-interest-note">
+                <div class="intp-note-head">
+                  <span class="note-label">Pola Pikir INTP &amp; Minat</span>
+                  <span class="intp-badge" id="intpMoodBadge">Logician · Penasaran</span>
+                </div>
+                <ul>
+                  <li>Web Development</li>
+                  <li>Desain UI/UX</li>
+                  <li>Frontend Development</li>
+                  <li>Desain Kreatif</li>
+                  <li>Kreativitas Digital</li>
+                  <li>Visual Thinking</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-kicker">✿ Tentang Saya · INTP</span>
+            <h2 class="section-title">Sedikit Tentang Saya</h2>
+
+            <div class="about-text">
+              <p>
+                Halo! Aku Intan, mahasiswi Informatika semester 5 di UIN Sultan Maulana Hasanuddin Banten yang suka mengeksplorasi titik temu antara logika teknologi dan estetika desain.
+              </p>
+              <p>
+                Sebagai seorang <strong>INTP</strong> dan <strong>visual thinker</strong>, aku paling senang mengulik cara kerja sesuatu, mencari pola dari ide-ide abstrak, lalu menerjemahkannya menjadi tampilan web dan UI/UX yang rapi, fungsional, sekaligus nyaman dipandang. Buatku, ngoding dan mendesain adalah dua cara seru untuk mewujudkan rasa penasaran jadi karya nyata.
+              </p>
+            </div>
+
+            <div class="about-pills">
+              <span class="info-pill pill-green">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                Mahasiswi Informatika
+              </span>
+              <span class="info-pill pill-yellow">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Semester 5
+              </span>
+              <span class="info-pill pill-peach">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.04Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.04Z"/></svg>
+                INTP · Visual Thinker
+              </span>
+              <span class="info-pill pill-pink">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                Web &amp; Desain UI/UX
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">🌱 Perjalanan Belajar</span>
+          <h2 class="section-title">Pendidikan &amp; Momen Seru</h2>
+          <p class="section-subtitle">
+            Setiap fase belajar membentuk cara saya berpikir, berkolaborasi, dan berkarya hingga hari ini.
+          </p>
+        </div>
+
+        <div class="edu-timeline">
+          <!-- Perguruan Tinggi -->
+          <article class="edu-card edu-uni reveal">
+            <div class="edu-timeline-marker" aria-hidden="true">
+              <span>🎓</span>
+            </div>
+
+            <div class="edu-card-inner">
+              <div class="edu-meta-col">
+                <span class="edu-badge badge-green">2024 – Sekarang</span>
+                <h3 class="edu-school">UIN Sultan Maulana Hasanuddin Banten</h3>
+                <p class="edu-program">Program Studi Informatika</p>
+                <p class="edu-status">Mahasiswi Semester 5</p>
+                <p class="edu-desc">
+                  Mendalami rekayasa perangkat lunak, teknologi web, perancangan antarmuka (UI/UX), serta berbagai kegiatan kolaboratif di lingkungan Informatika.
+                </p>
+              </div>
+
+              <div class="edu-collage" aria-label="Galeri foto kuliah">
+                <button type="button" class="polaroid-thumb p-tilt-left lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-praktikum-lab.jpg"
+                  data-title="Praktikum — UIN SMHB"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Kegiatan praktikum bersama teman-teman Informatika di laboratorium UIN Sultan Maulana Hasanuddin Banten.">
+                  <img src="assets/education/kuliah/kuliah-praktikum-lab.jpg" alt="Kegiatan praktikum mahasiswa Informatika UIN SMHB" loading="lazy">
+                  <span class="polaroid-label">Praktikum</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-right lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-itcamp-indoor.jpg"
+                  data-title="IT Camp Informatika"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Kebersamaan dan sesi mentoring saat kegiatan IT Camp Informatika.">
+                  <img src="assets/education/kuliah/kuliah-itcamp-indoor.jpg" alt="Foto bersama IT Camp Informatika" loading="lazy">
+                  <span class="polaroid-label">IT Camp</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-slight lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-class-labcoat.jpg"
+                  data-title="Lab Squad"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Foto bersama teman-teman Informatika mengenakan jas lab di depan gedung fakultas.">
+                  <img src="assets/education/kuliah/kuliah-class-labcoat.jpg" alt="Mahasiswa Informatika UIN SMHB mengenakan jas lab" loading="lazy">
+                  <span class="polaroid-label">Lab Squad</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-left lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-batik-class.jpg"
+                  data-title="Informatika '24A"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Foto kelas Informatika '24A bersama di kampus UIN SMHB.">
+                  <img src="assets/education/kuliah/kuliah-batik-class.jpg" alt="Foto kelas Informatika '24A di kampus" loading="lazy">
+                  <span class="polaroid-label">Informatika '24A</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-right lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-itcamp-outdoor.jpg"
+                  data-title="IT Camp"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Momen kegiatan luar ruangan saat IT Camp bersama keluarga besar Informatika.">
+                  <img src="assets/education/kuliah/kuliah-itcamp-outdoor.jpg" alt="Kegiatan outdoor IT Camp Informatika" loading="lazy">
+                  <span class="polaroid-label">IT Camp</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-left lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-quizify-presentation.jpg"
+                  data-title="Presentasi Quizify"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Presentasi proyek aplikasi kuis interaktif Quizify bersama tim EduNova di kelas Informatika.">
+                  <img src="assets/education/kuliah/kuliah-quizify-presentation.jpg" alt="Presentasi proyek Quizify di kelas Informatika" style="object-position: center 72%;" loading="lazy">
+                  <span class="polaroid-label">Presentasi Quizify</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-slight lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-sains-run.jpg"
+                  data-title="Sains Run FST"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Kegiatan olahraga bersama dan kebersamaan saat acara Sains Run di kampus.">
+                  <img src="assets/education/kuliah/kuliah-sains-run.jpg" alt="Acara Sains Run mahasiswa Fakultas Sains dan Teknologi" loading="lazy">
+                  <span class="polaroid-label">Sains Run</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-right lightbox-trigger"
+                  data-src="assets/education/kuliah/kuliah-lab-komputer.jpg"
+                  data-title="Praktikum Lab Komputer"
+                  data-category="Kuliah · 2024–Sekarang"
+                  data-desc="Foto bersama dosen dan teman-teman Informatika setelah kelas di laboratorium komputer.">
+                  <img src="assets/education/kuliah/kuliah-lab-komputer.jpg" alt="Foto bersama di laboratorium komputer Informatika UIN SMHB" loading="lazy">
+                  <span class="polaroid-label">w/pak wawan</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SMA -->
+          <article class="edu-card edu-sma reveal">
+            <div class="edu-timeline-marker marker-yellow" aria-hidden="true">
+              <span>🏫</span>
+            </div>
+
+            <div class="edu-card-inner">
+              <div class="edu-meta-col">
+                <span class="edu-badge badge-yellow">2021 – 2024</span>
+                <h3 class="edu-school">SMA Negeri 15 Kabupaten Tangerang</h3>
+                <p class="edu-program">Sekolah Menengah Atas</p>
+                <p class="edu-status">Alumni 2024</p>
+                <p class="edu-desc">
+                  Tempat awal mula ketertarikan saya pada dunia kreatif—aktif di Japan Club, divisi mading jurnalistik, seni visual, dan kenangan sekolah yang tak terlupakan.
+                </p>
+              </div>
+
+              <div class="edu-collage" aria-label="Galeri foto SMA">
+                <button type="button" class="polaroid-thumb p-tilt-right lightbox-trigger"
+                  data-src="assets/education/sma/sma-kaligrafi-award.jpg"
+                  data-title="Juara 2 Kaligrafi Isra Mi'raj"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Menerima penghargaan Juara 2 lomba kaligrafi Isra Mi'raj di SMA Negeri 15 Kabupaten Tangerang.">
+                  <img src="assets/education/sma/sma-kaligrafi-award.jpg" alt="Intan menerima penghargaan lomba kaligrafi di SMAN 15 Kabupaten Tangerang" loading="lazy">
+                  <span class="polaroid-label">Juara Kaligrafi</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-left lightbox-trigger"
+                  data-src="assets/education/sma/sma-japan-club.jpg"
+                  data-title="Japan Club (Haruka)"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Foto bersama anggota Japan Club sambil membentangkan spanduk organisasi di sekolah.">
+                  <img src="assets/education/sma/sma-japan-club.jpg" alt="Anggota Japan Club di SMAN 15 Kabupaten Tangerang" loading="lazy">
+                  <span class="polaroid-label">Japan Club</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-slight lightbox-trigger"
+                  data-src="assets/education/sma/sma-yukata-japan-club.jpg"
+                  data-title="Demo Eskul Japan Club"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Penampilan demo ekstrakurikuler Japan Club mengenakan yukata di taman sekolah Libelta.">
+                  <img src="assets/education/sma/sma-yukata-japan-club.jpg" alt="Anggota Japan Club mengenakan yukata saat demo eskul" loading="lazy">
+                  <span class="polaroid-label">Demo Eskul Japan Club</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-left lightbox-trigger"
+                  data-src="assets/education/sma/sma-teachers-day-mading.jpg"
+                  data-title="Hari Guru &amp; Poster"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Perayaan Hari Guru bersama teman sekelas beserta karya poster kreatif.">
+                  <img src="assets/education/sma/sma-teachers-day-mading.jpg" alt="Foto kelas merayakan Hari Guru di SMAN 15" loading="lazy">
+                  <span class="polaroid-label">Hari Guru</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-right lightbox-trigger"
+                  data-src="assets/education/sma/sma-bromo-studytour.jpg"
+                  data-title="Study Tour ke Gunung Bromo"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Momen seru Study Tour masa SMA bersama teman-teman di Gunung Bromo.">
+                  <img src="assets/education/sma/sma-bromo-studytour.jpg" alt="Foto Study Tour SMA di Gunung Bromo" loading="lazy">
+                  <span class="polaroid-label">Study Tour</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-left lightbox-trigger"
+                  data-src="assets/education/sma/sma-pementasan-teater.jpg"
+                  data-title="Pementasan Teater Modern"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Pementasan teater modern kelas bersama teman-teman di aula SMA Negeri 15 Kabupaten Tangerang.">
+                  <img src="assets/education/sma/sma-pementasan-teater.jpg" alt="Pementasan teater modern di SMAN 15 Kabupaten Tangerang" loading="lazy">
+                  <span class="polaroid-label">Pementasan Teater</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-slight lightbox-trigger"
+                  data-src="assets/education/sma/sma-acara-sekolah.jpg"
+                  data-title="Kebersamaan Acara Sekolah"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Momen seru bersama teman-teman memakai seragam olahraga saat acara sekolah berlangsung.">
+                  <img src="assets/education/sma/sma-acara-sekolah.jpg" alt="Kebersamaan siswa SMAN 15 Kabupaten Tangerang saat acara sekolah" loading="lazy">
+                  <span class="polaroid-label">Acara Sekolah</span>
+                </button>
+
+                <button type="button" class="polaroid-thumb p-tilt-right lightbox-trigger"
+                  data-src="assets/education/sma/sma-praktikum-libelta.jpg"
+                  data-title="Praktikum &amp; Pramuka Libelta"
+                  data-category="SMA Negeri 15 Kab. Tangerang · 2021–2024"
+                  data-desc="Foto bersama teman-teman sekelas mengenakan jas lab dan seragam pramuka di depan taman Libelta.">
+                  <img src="assets/education/sma/sma-praktikum-libelta.jpg" alt="Siswa SMAN 15 Kabupaten Tangerang memakai jas lab di taman Libelta" style="object-position: center 72%;" loading="lazy">
+                  <span class="polaroid-label">Praktikum SMA</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ORGANIZATIONAL EXPERIENCE SECTION ================= -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">🌼 Pengalaman Organisasi</span>
+          <h2 class="section-title">Hal-Hal yang Pernah Saya Jalani</h2>
+          <p class="section-subtitle">
+            Ekstrakurikuler dan komunitas kreatif tempat saya belajar kerja sama, tanggung jawab, serta penyajian visual.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Pengalaman 1 -->
+          <article class="exp-card exp-card-green reveal">
+            <div class="washi-tape tape-yellow" aria-hidden="true"></div>
+            <div class="exp-top">
+              <span class="exp-icon" aria-hidden="true">📒</span>
+              <!-- PLACEHOLDER TAHUN: Ubah tahun di bawah sesuai periode aktif -->
+              <span class="exp-year">2022 – 2023</span>
+            </div>
+            <h3 class="exp-position">Bendahara</h3>
+            <p class="exp-org">Japan Club</p>
+            <p class="exp-school">SMA Negeri 15 Kabupaten Tangerang</p>
+            <p class="exp-desc">
+              Bertanggung jawab mengelola pencatatan keuangan serta mendukung kebutuhan administrasi berbagai kegiatan Japan Club.
+            </p>
+          </article>
+
+          <!-- Pengalaman 2 -->
+          <article class="exp-card exp-card-peach reveal">
+            <div class="washi-tape tape-pink" aria-hidden="true"></div>
+            <div class="exp-top">
+              <span class="exp-icon" aria-hidden="true">📰</span>
+              <!-- PLACEHOLDER TAHUN: Ubah tahun di bawah sesuai periode aktif -->
+              <span class="exp-year">2021 – 2023</span>
+            </div>
+            <h3 class="exp-position">Anggota Divisi Mading</h3>
+            <p class="exp-org">Ekstrakurikuler Jurnalistik</p>
+            <p class="exp-school">SMA Negeri 15 Kabupaten Tangerang</p>
+            <p class="exp-desc">
+              Berpartisipasi aktif dalam kegiatan majalah dinding sekolah serta berkontribusi pada penyusunan konten dan presentasi visual yang menarik.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="skills section" id="skills">
+      <!-- Dekorasi animasi di margin section -->
+      <svg class="deco deco-code-tag anim-float-b" viewBox="0 0 110 74" aria-hidden="true">
+        <rect x="6" y="8" width="98" height="58" rx="14" fill="#A8DCF7" stroke="#344B3B" stroke-width="2.4"/>
+        <path d="M35 27 L22 37 L35 47" fill="none" stroke="#344B3B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M75 27 L88 37 L75 47" fill="none" stroke="#344B3B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M60 23 L50 51" fill="none" stroke="#FF9FB2" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+      <svg class="deco deco-marker anim-float-a" viewBox="0 0 130 85" aria-hidden="true">
+        <path d="M12 62 C26 42, 38 74, 54 54 C68 38, 82 70, 96 52" fill="none" stroke="#C9B8F0" stroke-width="6.5" stroke-linecap="round"/>
+        <g transform="rotate(34 96 36)">
+          <rect x="86" y="8" width="18" height="46" rx="5" fill="#FFFDF7" stroke="#344B3B" stroke-width="2.2"/>
+          <rect x="86" y="18" width="18" height="16" fill="#FF9FB2" stroke="#344B3B" stroke-width="1.8"/>
+          <path d="M89 54 H101 L98 62 H92 Z" fill="#344B3B"/>
+          <rect x="88" y="2" width="14" height="8" rx="3" fill="#F7D96B" stroke="#344B3B" stroke-width="2"/>
+        </g>
+      </svg>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">🎨 Alat &amp; Keahlian</span>
+          <h2 class="section-title">Alat &amp; Skill yang Saya Gunakan</h2>
+          <p class="section-subtitle">
+            Perangkat desain, aplikasi produktivitas, dan teknologi pemrograman di balik karya-karya saya.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Kategori 1: Alat Desain & Kreatif -->
+          <div class="skill-group skill-group-pink reveal">
+            <div class="skill-group-header">
+              <span class="skill-cat-dot dot-pink" aria-hidden="true"></span>
+              <h3>Alat Desain &amp; Kreatif</h3>
+            </div>
+            <div class="skill-cards-row">
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-figma" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <path d="M9 3h3v6H9a3 3 0 1 1 0-6z" fill="#F4C6B5" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M12 3h3a3 3 0 1 1 0 6h-3V3z" fill="#EBC8D5" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M9 9h3v6H9a3 3 0 1 1 0-6z" fill="#B9DDB8" stroke="#344B3B" stroke-width="1.6"/>
+                    <circle cx="15" cy="12" r="3" fill="#F6E7A6" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M9 15h3v3a3 3 0 1 1-3-3z" fill="#8EAD91" stroke="#344B3B" stroke-width="1.6"/>
+                  </svg>
+                </div>
+                <span class="skill-name">Figma</span>
+                <span class="skill-tag">UI/UX &amp; Prototipe</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-canva" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <circle cx="12" cy="12" r="9" fill="#B9DDB8" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M15.2 9.2a4.3 4.3 0 1 0 0 5.6" stroke="#344B3B" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="skill-name">Canva</span>
+                <span class="skill-tag">Poster &amp; Visual</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-ibis" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <path d="M15.5 4.5l4 4L9 19l-5 1 1-5L15.5 4.5z" fill="#F6E7A6" stroke="#344B3B" stroke-width="1.6" stroke-linejoin="round"/>
+                    <path d="M13 7l4 4" stroke="#344B3B" stroke-width="1.6"/>
+                  </svg>
+                </div>
+                <span class="skill-name">ibis Paint X</span>
+                <span class="skill-tag">Ilustrasi Digital</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kategori 2: Alat Produktivitas -->
+          <div class="skill-group skill-group-yellow reveal">
+            <div class="skill-group-header">
+              <span class="skill-cat-dot dot-yellow" aria-hidden="true"></span>
+              <h3>Alat Produktivitas</h3>
+            </div>
+            <div class="skill-cards-row">
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-word" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <rect x="4" y="3" width="16" height="18" rx="3" fill="#B9DDB8" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M7.5 8l1.7 8 2.8-6 2.8 6 1.7-8" stroke="#344B3B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <span class="skill-name">Microsoft Word</span>
+                <span class="skill-tag">Dokumentasi</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-excel" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <rect x="4" y="3" width="16" height="18" rx="3" fill="#8EAD91" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#FFF9ED" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="skill-name">Microsoft Excel</span>
+                <span class="skill-tag">Spreadsheet &amp; Data</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-ppt" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <rect x="4" y="3" width="16" height="18" rx="3" fill="#F4C6B5" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M9 16V8h3.5a2.5 2.5 0 0 1 0 5H9" stroke="#344B3B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <span class="skill-name">Microsoft PowerPoint</span>
+                <span class="skill-tag">Presentasi</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-office" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <rect x="4" y="4" width="7" height="7" rx="1.5" fill="#F4C6B5" stroke="#344B3B" stroke-width="1.5"/>
+                    <rect x="13" y="4" width="7" height="7" rx="1.5" fill="#F6E7A6" stroke="#344B3B" stroke-width="1.5"/>
+                    <rect x="4" y="13" width="7" height="7" rx="1.5" fill="#B9DDB8" stroke="#344B3B" stroke-width="1.5"/>
+                    <rect x="13" y="13" width="7" height="7" rx="1.5" fill="#EBC8D5" stroke="#344B3B" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <span class="skill-name">Microsoft Office</span>
+                <span class="skill-tag">Paket Perkantoran</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kategori 3: Pengembangan & Teknologi -->
+          <div class="skill-group skill-group-green reveal">
+            <div class="skill-group-header">
+              <span class="skill-cat-dot dot-green" aria-hidden="true"></span>
+              <h3>Pengembangan &amp; Teknologi</h3>
+            </div>
+            <div class="skill-cards-row">
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-html" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <path d="M4 3l1.5 16L12 21l6.5-2L20 3H4z" fill="#F4C6B5" stroke="#344B3B" stroke-width="1.6" stroke-linejoin="round"/>
+                    <path d="M8.5 9.5L6.5 12l2 2.5M15.5 9.5l2 2.5-2 2.5M13 8.5l-2 7" stroke="#344B3B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <span class="skill-name">HTML</span>
+                <span class="skill-tag">Struktur Semantik</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-css" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <path d="M4 3l1.5 16L12 21l6.5-2L20 3H4z" fill="#B9DDB8" stroke="#344B3B" stroke-width="1.6" stroke-linejoin="round"/>
+                    <path d="M8.5 8.5h7l-.7 3.5H9.5l.3 2.5 2.2.8 2.2-.8.3-1.5" stroke="#344B3B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <span class="skill-name">CSS</span>
+                <span class="skill-tag">Tampilan Responsif</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-js" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <rect x="4" y="4" width="16" height="16" rx="3" fill="#F6E7A6" stroke="#344B3B" stroke-width="1.6"/>
+                    <path d="M10.5 10v5a2 2 0 0 1-2 2c-.7 0-1.2-.3-1.5-.7M16.5 11.5c-.3-.7-1-1-1.8-1-1 0-1.7.5-1.7 1.3 0 1.8 3.6 1.1 3.6 3.2 0 1-.9 1.7-2.1 1.7-1 0-1.8-.4-2.2-1.2" stroke="#344B3B" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-tag">Interaktivitas &amp; DOM</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-icon-wrap icon-python" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                    <path d="M12 3c-3 0-3.2 1.3-3.2 2.7v2h5.2v.8H7.2C5.4 8.5 4 9.7 4 12s1.4 3.5 3.2 3.5h1.6v-2c0-1.5 1.3-2.8 2.8-2.8h4c1.3 0 2.4-1.1 2.4-2.4V5.7C18 4.2 16.5 3 12 3Z" fill="#B9DDB8" stroke="#344B3B" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M12 21c3 0 3.2-1.3 3.2-2.7v-2H10v-.8h6.8c1.8 0 3.2-1.2 3.2-3.5s-1.4-3.5-3.2-3.5h-1.6v2c0 1.5-1.3 2.8-2.8 2.8h-4c-1.3 0-2.4 1.1-2.4 2.4v2.6C6 19.8 7.5 21 12 21Z" fill="#F6E7A6" stroke="#344B3B" stroke-width="1.5" stroke-linejoin="round"/>
+                    <circle cx="10.2" cy="5.6" r="0.8" fill="#344B3B"/>
+                    <circle cx="13.8" cy="18.4" r="0.8" fill="#344B3B"/>
+                  </svg>
+                </div>
+                <span class="skill-name">Python</span>
+                <span class="skill-tag">Logika &amp; Pemrograman</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="projects section" id="projects">
+      <!-- Ikon Laptop Animasi (Vibe Coding) dipindah ke area Proyek agar tidak menghalangi teks Hero -->
+      <svg class="deco deco-laptop-projects anim-float-a" viewBox="0 0 150 115" aria-hidden="true">
+        <rect x="22" y="14" width="106" height="68" rx="9" fill="#B9DDB8" stroke="#344B3B" stroke-width="2.5"/>
+        <rect x="30" y="22" width="90" height="52" rx="5" fill="#FFFDF7" stroke="#344B3B" stroke-width="2"/>
+        <rect x="37" y="30" width="24" height="6" rx="3" fill="#FF9FB2"/>
+        <rect x="65" y="30" width="34" height="6" rx="3" fill="#A8DCF7"/>
+        <rect x="44" y="41" width="38" height="6" rx="3" fill="#F7D96B"/>
+        <rect x="86" y="41" width="22" height="6" rx="3" fill="#C9B8F0"/>
+        <rect x="44" y="52" width="26" height="6" rx="3" fill="#B9DDB8"/>
+        <rect x="74" y="52" width="16" height="6" rx="3" fill="#FFC49B"/>
+        <rect x="37" y="63" width="18" height="5" rx="2.5" fill="#8EAD91"/>
+        <rect class="code-cursor" x="59" y="62" width="3" height="8" rx="1.5" fill="#344B3B"/>
+        <path d="M10 82 H140 L132 96 C130 99 127 101 123 101 H27 C23 101 20 99 18 96 Z" fill="#F7D96B" stroke="#344B3B" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="60" y="86" width="30" height="4" rx="2" fill="#344B3B" opacity="0.35"/>
+      </svg>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">💻 Proyek Website</span>
+          <h2 class="section-title">Website yang Pernah Saya Buat</h2>
+          <p class="section-subtitle">
+            Website nyata yang dirancang dan dibangun dari nol menggunakan HTML, CSS, dan JavaScript.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyek 1: DearIntan Studio -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrap">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <img
+                src="assets/projects/dearintan-studio.png"
+                alt="Tampilan website DearIntan Studio"
+                class="project-thumb"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-body">
+              <span class="project-cat cat-pink">Web Kreatif &amp; Galeri Pribadi</span>
+              <h3 class="project-title">DearIntan Studio</h3>
+              <p class="project-desc">
+                Website galeri karya pribadi yang menampilkan lukisan, gambar, ilustrasi digital, poster, dan karya pesanan—dilengkapi filter kategori, kolase polaroid, serta lightbox interaktif.
+              </p>
+              <div class="project-footer">
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <a
+                  href="https://wennpiee.github.io/DearIntan-Studio/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <span>Lihat Website</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 2: IIK CELLCOM -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrap">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <img
+                src="assets/projects/iik-cellcom.png"
+                alt="Tampilan website IIK CELLCOM Service Center"
+                class="project-thumb"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-body">
+              <span class="project-cat cat-yellow">Web Layanan &amp; Bisnis</span>
+              <h3 class="project-title">IIK CELLCOM</h3>
+              <p class="project-desc">
+                Website multi-halaman untuk pusat layanan servis HP &amp; laptop, produk digital, informasi cabang Tangerang &amp; Serang, testimoni pelanggan, serta modal konsultasi WhatsApp cabang.
+              </p>
+              <div class="project-footer">
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <a
+                  href="https://wennpiee.github.io/iik-cellcom/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <span>Lihat Website</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= UI/UX DESIGN SHOWCASE ================= -->
+    <section class="uiux section" id="uiux">
+      <svg class="deco deco-cursor anim-float-a" viewBox="0 0 90 90" aria-hidden="true">
+        <path d="M20 14 L34 68 L45 48 L67 42 Z" fill="#C9B8F0" stroke="#344B3B" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="64" cy="22" r="8" fill="#F7D96B" stroke="#344B3B" stroke-width="2"/>
+      </svg>
+      <svg class="deco deco-sparkle-uiux anim-twinkle" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 6 L37 26 L56 31 L37 36 L32 56 L27 36 L8 31 L27 26 Z" fill="#FF9FB2" stroke="#344B3B" stroke-width="2.2" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">✨ Galeri UI/UX</span>
+          <h2 class="section-title">Karya Kecil yang Saya Rancang</h2>
+          <p class="section-subtitle">
+            Kumpulan antarmuka, ide produk, dan pengalaman digital yang pernah saya kerjakan.
+          </p>
+        </div>
+
+        <div class="uiux-bento-grid">
+          <!-- UI/UX Item 1 -->
+          <article class="uiux-card uiux-featured reveal">
+            <button
+              type="button"
+              class="uiux-image-btn lightbox-trigger"
+              data-src="assets/uiux/uiux-quizify.png"
+              data-title="Quizify — Aplikasi Kuis Interaktif &amp; Admin Web"
+              data-category="Desain UI/UX Mobile &amp; Web"
+              data-desc="Eksplorasi UI/UX menyeluruh untuk Quizify ('Belajar Jadi Petualangan'), mencakup splash, login, dasbor XP &amp; streak, alur kuis, papan peringkat, profil pengguna, hingga dasbor admin web."
+              aria-label="Lihat desain UI/UX Quizify ukuran penuh"
+            >
+              <img
+                src="assets/uiux/uiux-quizify.png"
+                alt="Desain layar aplikasi mobile dan admin web Quizify"
+                loading="lazy"
+              >
+              <span class="zoom-hint" aria-hidden="true">🔍 Klik untuk memperbesar</span>
+            </button>
+            <div class="uiux-info">
+              <span class="uiux-cat cat-green">UI/UX Mobile &amp; Web</span>
+              <h3>Quizify — Platform Kuis Interaktif</h3>
+              <p>
+                Desain aplikasi belajar bergamifikasi &amp; dasbor admin dengan sistem XP, streak, kategori kuis, dan papan peringkat.
+              </p>
+            </div>
+          </article>
+
+          <!-- UI/UX Item 2 -->
+          <article class="uiux-card reveal">
+            <button
+              type="button"
+              class="uiux-image-btn lightbox-trigger"
+              data-src="assets/uiux/uiux-jelly-potter.png"
+              data-title="Jelly Potter — Aplikasi Pemesanan Minuman"
+              data-category="Desain UI/UX Aplikasi Mobile"
+              data-desc="Alur pemesanan minuman yang playful untuk Jelly Potter, mulai dari masuk/daftar, peta cabang terdekat, katalog menu, kustomisasi gula/es/topping, keranjang, pembayaran QRIS, hingga poin loyalitas."
+              aria-label="Lihat desain UI/UX Jelly Potter ukuran penuh"
+            >
+              <img
+                src="assets/uiux/uiux-jelly-potter.png"
+                alt="Desain layar aplikasi pemesanan minuman Jelly Potter"
+                loading="lazy"
+              >
+              <span class="zoom-hint" aria-hidden="true">🔍 Klik untuk perbesar</span>
+            </button>
+            <div class="uiux-info">
+              <span class="uiux-cat cat-yellow">UI/UX Aplikasi Mobile</span>
+              <h3>Jelly Potter — Aplikasi Pemesanan</h3>
+              <p>
+                Perancangan alur lengkap pelanggan dari memilih minuman dan topping hingga pembayaran QRIS dan pelacakan poin.
+              </p>
+            </div>
+          </article>
+
+          <!-- UI/UX Item 3 -->
+          <article class="uiux-card reveal">
+            <button
+              type="button"
+              class="uiux-image-btn lightbox-trigger"
+              data-src="assets/uiux/uiux-iik-cellcom.png"
+              data-title="IIK CELLCOM — Prototipe Web Multi-Halaman"
+              data-category="Desain UI/UX Web Responsif"
+              data-desc="Prototipe tata letak lengkap untuk website IIK CELLCOM Service Center mencakup halaman Beranda, Layanan Digital, Katalog Servis, Cabang, Tentang Kami, dan Kontak."
+              aria-label="Lihat desain UI/UX IIK CELLCOM ukuran penuh"
+            >
+              <img
+                src="assets/uiux/uiux-iik-cellcom.png"
+                alt="Desain UI/UX multi-halaman website IIK CELLCOM"
+                loading="lazy"
+              >
+              <span class="zoom-hint" aria-hidden="true">🔍 Klik untuk perbesar</span>
+            </button>
+            <div class="uiux-info">
+              <span class="uiux-cat cat-peach">Prototipe Web UI/UX</span>
+              <h3>IIK CELLCOM — Antarmuka Service Center</h3>
+              <p>
+                Desain layout mobile-first multi-halaman yang menata informasi harga servis, peta cabang, dan alur konsultasi cepat.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATES SECTION ================= -->
+    <section class="certificates section" id="certificates">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">🏅 Pencapaian &amp; Pembelajaran</span>
+          <h2 class="section-title">Sertifikat</h2>
+          <p class="section-subtitle">
+            Kelas, kompetisi, dan pencapaian yang telah saya selesaikan. Filter berdasarkan kategori atau klik sertifikat untuk membukanya.
+          </p>
+        </div>
+
+        <div class="cert-filters reveal" id="certFilters" role="tablist" aria-label="Kategori sertifikat">
+          <button type="button" class="filter-btn active" data-category="All" role="tab" aria-selected="true">Semua</button>
+          <button type="button" class="filter-btn" data-category="Web Development" role="tab" aria-selected="false">Web Development</button>
+          <button type="button" class="filter-btn" data-category="Programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-category="UI/UX &amp; Design" role="tab" aria-selected="false">Design</button>
+          <button type="button" class="filter-btn" data-category="Personal Development" role="tab" aria-selected="false">Pengembangan Diri</button>
+          <button type="button" class="filter-btn" data-category="Other Certificates" role="tab" aria-selected="false">Sertifikat Lainnya</button>
+        </div>
+
+        <div class="cert-grid" id="certGrid" aria-live="polite">
+          <noscript>
+            <p class="noscript-note">Aktifkan JavaScript untuk melihat dan memfilter seluruh sertifikat.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= CONTACT & FOOTER (TERPADU) ================= -->
+  <footer class="contact-footer section" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <svg class="contact-deco-flower anim-spin-slow" viewBox="0 0 90 90" aria-hidden="true">
+          <g fill="#FF9FB2" stroke="#344B3B" stroke-width="2">
+            <circle cx="45" cy="20" r="13"/>
+            <circle cx="70" cy="45" r="13"/>
+            <circle cx="45" cy="70" r="13"/>
+            <circle cx="20" cy="45" r="13"/>
+          </g>
+          <circle cx="45" cy="45" r="12" fill="#F7D96B" stroke="#344B3B" stroke-width="2"/>
+        </svg>
+
+        <svg class="contact-deco-plane anim-float-b" viewBox="0 0 96 76" aria-hidden="true">
+          <path d="M12 36 L84 12 L58 64 L42 44 Z" fill="#A8DCF7" stroke="#344B3B" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M84 12 L42 44 L44 62 L52 50" fill="#FFFDF7" stroke="#344B3B" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+
+        <div class="contact-main-grid">
+          <div class="contact-content">
+            <span class="section-kicker">💌 Mari Terhubung</span>
+            <h2 class="section-title">Mari Berkarya Bersama</h2>
+            <p class="contact-desc">
+              Punya proyek, ide seru, atau sekadar ingin menyapa? Saya akan sangat senang mendengarnya!
+            </p>
+
+            <div class="contact-primary-actions">
+              <a href="mailto:intannurjanah3001@gmail.com" class="btn btn-dark">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span>Kirim Email</span>
+              </a>
+              <button type="button" class="btn btn-cream" id="copyEmailBtn" data-email="intannurjanah3001@gmail.com">
+                <span>Salin Alamat Email</span>
+              </button>
+            </div>
+            <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-links-grid">
+            <a href="mailto:intannurjanah3001@gmail.com" class="contact-link-tile">
+              <span class="contact-tile-icon tile-peach" aria-hidden="true">✉</span>
+              <div>
+                <strong>Email</strong>
+                <span>intannurjanah3001@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="https://instagram.com/intnnrjnh___" target="_blank" rel="noopener noreferrer" class="contact-link-tile">
+              <span class="contact-tile-icon tile-pink" aria-hidden="true">✿</span>
+              <div>
+                <strong>Instagram</strong>
+                <span>@intnnrjnh___</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/wennpiee" target="_blank" rel="noopener noreferrer" class="contact-link-tile">
+              <span class="contact-tile-icon tile-green" aria-hidden="true">⌘</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/wennpiee</span>
+              </div>
+            </a>
+
+            <!-- PLACEHOLDER: Ganti href dengan link profil LinkedIn Anda -->
+            <a href="https://www.linkedin.com/in/intan-nur-janah-26b1173b3/" target="_blank" rel="noopener noreferrer" class="contact-link-tile">
+              <span class="contact-tile-icon tile-yellow" aria-hidden="true">in</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/Intan Nur Janah</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <div class="footer-brand">
+            <span class="brand-text">intan<span class="brand-dot">.</span></span>
+            <span class="footer-tagline">Dibuat dengan kreativitas &amp; cerita.</span>
+          </div>
+          <p class="footer-copy">
+            &copy; <span id="currentYear">2026</span> Intan Nur Janah. Hak cipta dilindungi.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BACK TO TOP BUTTON ================= -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- ================= LIGHTBOX / MODAL PRATINJAU ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau">&times;</button>
+
+      <div class="lightbox-media">
+        <img src="" alt="" id="lightboxImg">
+      </div>
+
+      <div class="lightbox-caption">
+        <span class="lightbox-cat" id="lightboxCat"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <div class="lightbox-extra" id="lightboxExtra"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
