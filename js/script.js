@@ -6,8 +6,10 @@
 
 /**
  * 1. CERTIFICATES DATA
- * To add your Google Drive link, replace "PASTE_GOOGLE_DRIVE_LINK_HERE"
- * with your actual sharing URL (e.g. "https://drive.google.com/file/d/...").
+ * Semua sertifikat terhubung ke folder Google Drive di bawah ini.
+ * Untuk mengarahkan satu sertifikat ke file spesifik, isi driveUrl-nya
+ * dengan link file (mis. "https://drive.google.com/file/d/ID_FILE/view").
+ * Jika driveUrl kosong, tombol otomatis membuka folder Drive.
  * Supported categories:
  * - "Web Development"
  * - "Programming"
@@ -15,118 +17,120 @@
  * - "Personal Development"
  * - "Other Certificates"
  */
+const DRIVE_FOLDER_URL = "https://drive.google.com/drive/folders/1dt64zu2oVL2k3Nutt7ti_GJmTLdG42KH";
+
 const CERTIFICATES_DATA = [
   {
     title: "Belajar Dasar Pemrograman Web",
     category: "Web Development",
     issuer: "Dicoding Indonesia · Sep 2026",
     image: "assets/certificates/cert-dicoding-web.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1orJWdp8wem3E9F5jawUnHZvXZSqJRh5o/view?usp=sharing"
   },
   {
     title: "Belajar Membuat Front-End Web untuk Pemula",
     category: "Web Development",
     issuer: "Dicoding Indonesia · Sep 2026",
     image: "assets/certificates/cert-dicoding-frontend.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/15k_q9alf_Y-Whldl0wZhM7AlLX4lRoBR/view?usp=sharing"
   },
   {
     title: "Belajar Dasar Pemrograman JavaScript",
     category: "Programming",
     issuer: "Dicoding Indonesia · Sep 2026",
     image: "assets/certificates/cert-dicoding-javascript.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/18KOrPiebLMfnVi6lsLgKAjE8PLd7gVcK/view?usp=sharing"
   },
   {
     title: "Belajar Back-End Pemula dengan JavaScript",
     category: "Programming",
     issuer: "Dicoding Indonesia · Okt 2026 (PDF Page 1)",
     image: "assets/certificates/cert-dicoding-backend-js.png",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/119XdRxy4p5mdHg3NnaJPu9YGH_m9rJ7e/view?usp=sharing"
   },
   {
     title: "Lomba Poster Nasional 2026",
     category: "UI/UX & Design",
     issuer: "Bale ITE Training Center x Alpha Story ID · Mar 2026",
     image: "assets/certificates/cert-lomba-poster-nasional-2026.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1F4yKjsY99b78y05DylQvMysgNOaYlsfp/view?usp=sharing"
   },
   {
     title: "Infographic Poster Competition INSPACE 2025",
     category: "UI/UX & Design",
     issuer: "HMSI Institut Teknologi Kalimantan · Sep 2025",
     image: "assets/certificates/cert-inspace-infographic-2025.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/14H3Hseuj-tno5u6H_qO_nniqW0FxXh4P/view?usp=sharing"
   },
   {
     title: "Colorful Creations Challenge 2025",
     category: "UI/UX & Design",
     issuer: "HMM Universitas Gunadarma · 2025",
     image: "assets/certificates/cert-colorful-creations-2025.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1MfYgN8rzZaYFcbufYEYtiYaBzi3td9un/view?usp=sharing"
   },
   {
     title: "Juara 2 Lomba Kaligrafi Isra Mi'raj 2023",
     category: "UI/UX & Design",
     issuer: "SMAN 15 Kabupaten Tangerang · 2023",
     image: "assets/certificates/cert-kaligrafi-juara2-2023.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1M3a3KBgN8nNtLXxC0Wexy4diIu9E1E18/view?usp=sharing"
   },
   {
     title: "Belajar Strategi Pengembangan Diri",
     category: "Personal Development",
     issuer: "Dicoding Indonesia · Sep 2026",
     image: "assets/certificates/cert-dicoding-pengembangan-diri.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1Hv6g5kLDGgkW85KRrN-KLLG7KULIINb-/view?usp=sharing"
   },
   {
     title: "Introduction to Financial Literacy",
     category: "Personal Development",
     issuer: "Dicoding Indonesia · Sep 2026",
     image: "assets/certificates/cert-dicoding-financial-literacy.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/15RXdE6TFHDSeK3a2q13K5SQqv5OvF6VF/view?usp=sharing"
   },
   {
     title: "KARIMAH — Kajian Ramadhan Ilmiah Muslimah",
     category: "Personal Development",
     issuer: "FMDKI Daerah Banggai · Feb 2026",
     image: "assets/certificates/cert-karimah-fmdki-2026.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/10_w1cPQ4RW7mdjOaPjUoIZFGzz3sw-vt/view?usp=sharing"
   },
   {
     title: "Siswa Berbakat MPLS Tahun 2021",
     category: "Personal Development",
     issuer: "SMAN 15 Kabupaten Tangerang · 2021",
     image: "assets/certificates/cert-siswa-berbakat-mpls-2021.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1lV6qKUn9Mervabf-FKI5hO2oBVIXk3wI/view?usp=sharing"
   },
   {
     title: "Peraih Medali Perak Olimpiade Sains Nasional KSI-HP 2025 (Matematika)",
     category: "Other Certificates",
     issuer: "Puskanas · Bidang Matematika · Predikat A · Jan 2025",
     image: "assets/certificates/cert-ksi-matematika-2025.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1IYoDzwAWT6KulYlks3pnt00QW1-VSeTT/view?usp=sharing"
   },
   {
     title: "Seminar Bootcamp Teknologi HMPS Informatika",
     category: "Other Certificates",
     issuer: "HMPS Informatika UIN SMHB · Jun 2025",
     image: "assets/certificates/cert-bootcamp-hmps-informatika.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1Aa_U64MhiM-9FKaBS9T43VHEgs2yCLeO/view?usp=sharing"
   },
   {
     title: "Kompetisi Ilmiah PTKIN (KI-PTKIN) 2025",
     category: "UI/UX & Design",
     issuer: "FORDEK FST PTKIN & UIN Raden Fatah · Jul 2025",
     image: "assets/certificates/cert-ki-ptkin-2025.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1FfY_Tbn_Rdwf3L07T5378AAzRhUktm1n/view?usp=sharing"
   },
   {
     title: "Kreasi Sistem Informasi (KREASINFO) 2024",
     category: "UI/UX & Design",
     issuer: "HMPS-SI UIN Datokarama Palu · 2024",
     image: "assets/certificates/cert-kreasinfo-2024.jpg",
-    driveUrl: "PASTE_GOOGLE_DRIVE_LINK_HERE"
+    driveUrl: "https://drive.google.com/file/d/1jY8WCTtbFbAERkWmFJurfVwhkL8NTbCJ/view?usp=sharing"
   }
 ];
 
@@ -316,6 +320,11 @@ function initCertificates() {
     return typeof url === "string" && /^https?:\/\//i.test(url.trim());
   }
 
+  // Link file spesifik jika ada, kalau tidak pakai folder Drive
+  function resolveDriveUrl(cert) {
+    return isRealUrl(cert.driveUrl) ? cert.driveUrl.trim() : DRIVE_FOLDER_URL;
+  }
+
   function renderCertificates(category) {
     const filtered =
       category === "All"
@@ -336,7 +345,7 @@ function initCertificates() {
       card.className = "cert-card";
 
       const badgeClass = CATEGORY_BADGE_CLASS[cert.category] || "cert-cat-other";
-      const hasDriveLink = isRealUrl(cert.driveUrl);
+      const hasDriveLink = true;
 
       const thumbBox = document.createElement("div");
       thumbBox.className = "cert-thumb-box";
@@ -370,7 +379,7 @@ function initCertificates() {
       if (hasDriveLink) {
         const driveLink = document.createElement("a");
         driveLink.className = "cert-view-btn";
-        driveLink.href = cert.driveUrl;
+        driveLink.href = resolveDriveUrl(cert);
         driveLink.target = "_blank";
         driveLink.rel = "noopener noreferrer";
         driveLink.innerHTML = `<span>Lihat Sertifikat</span> <span aria-hidden="true">↗</span>`;
@@ -403,12 +412,12 @@ function initCertificates() {
   function openCertificatePreview(cert, showDriveNote = false) {
     if (!openLightboxFn) return;
 
-    const hasDrive = isRealUrl(cert.driveUrl);
+    const hasDrive = true;
     let extraHtml = "";
 
     if (hasDrive) {
       extraHtml = `
-        <a href="${cert.driveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+        <a href="${resolveDriveUrl(cert)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
           Buka Asli di Google Drive ↗
         </a>
       `;
